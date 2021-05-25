@@ -1,10 +1,10 @@
 Create new release
 
 1. Change version in `Readme.md`
-   - Increase release version
+   - Increase release version (should be of the form `2.0.0`)
    - Increase snapshot version (should be release + 0.0.1)
 2. Change version `build.gradle`
-   - Increase version, and remove "-SNAPSHOT" part
+   - Increase version (should be of the form `2.0.0`), and remove "-SNAPSHOT" part
 2. Update changelog: replace `[Unreleased]` by correct version and release date, and add 
    ```
    ## [Unreleased]
